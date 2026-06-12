@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Contact</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+<script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+VStar Diamonds
+</div>
+
+</header>
+
+<section class="section">
+
+<h1>
+Contact Us
+</h1>
+
+<br>
+
+<form
+id="contactForm"
+onsubmit=
+"submitForm(event)">
+
+<input
+type="text"
+id="name"
+placeholder="Name"
+required>
+
+<input
+type="email"
+placeholder="Email"
+required>
+
+<textarea
+placeholder="Message"
+rows="5"
+required>
+</textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+© 2026 VStar Diamonds
+
+</footer>
+
+</body>
+
+</html>
